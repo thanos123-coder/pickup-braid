@@ -1,0 +1,19 @@
+{
+  "name": "pickup-braid",
+  "version": "0.2.0",
+  "description": "Test which combinations of siblings’ after-school activities allow the household’s available adults to make every pickup.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "pickup-braid": "cli.mjs"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node build.mjs --check && node --test",
+    "demo": "node cli.mjs --demo"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "title": "The direct road reopens",
+  "note": "Cut Hall to Studio travel to 14 minutes. Mina reaches Early at minute 974, one minute before closing, and finishes 11 minutes earlier.",
+  "input": {
+    "sessions": [
+      {
+        "session": "Piano",
+        "activity": "Ivo music",
+        "place": "Hall",
+        "opens": 960,
+        "closes": 960,
+        "service": 0
+      },
+      {
+        "session": "Early",
+        "activity": "Bo art",
+        "place": "Studio",
+        "opens": 970,
+        "closes": 975,
+        "service": 0
+      },
+      {
+        "session": "Later",
+        "activity": "Bo art",
+        "place": "Studio",
+        "opens": 980,
+        "closes": 990,
+        "service": 5
+      }
+    ],
+    "adults": [
+      {
+        "adult": "Mina",
+        "place": "Home",
+        "ready": 930,
+        "until": 1010
+      }
+    ],
+    "journeys": [
+      {
+        "from": "Home",
+        "to": "Hall",
+        "minutes": 15
+      },
+      {
+        "from": "Home",
+        "to": "Studio",
+        "minutes": 10
+      },
+      {
+        "from": "Hall",
+        "to": "Studio",
+        "minutes": 14
+      },
+      {
+        "from": "Studio",
+        "to": "Hall",
+        "minutes": 15
+      }
+    ]
+  },
+  "table": "route",
+  "expected": [
+    {
+      "adult": "Mina",
+      "activity": "Ivo music",
+      "session": "Piano",
+      "from": "Home",
+      "place": "Hall",
+      "depart": 930,
+      "drive": 15,
+      "arrival": 945,
+      "wait": 15,
+      "pickup": 960,
+      "minutesBeforeClose": 0,
+      "end": 960
+    },
+    {
+      "adult": "Mina",
+      "activity": "Bo art",
+      "session": "Early",
+      "from": "Hall",
+      "place": "Studio",
+      "depart": 960,
+      "drive": 14,
+      "arrival": 974,
+      "wait": 0,
+      "pickup": 974,
+      "minutesBeforeClose": 1,
+      "end": 974
+    }
+  ]
+}

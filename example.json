@@ -1,0 +1,58 @@
+{
+  "sessions": [
+    {
+      "session": "Piano",
+      "activity": "Ivo music",
+      "place": "Hall",
+      "opens": 960,
+      "closes": 960,
+      "service": 0
+    },
+    {
+      "session": "Early",
+      "activity": "Bo art",
+      "place": "Studio",
+      "opens": 970,
+      "closes": 975,
+      "service": 0
+    },
+    {
+      "session": "Later",
+      "activity": "Bo art",
+      "place": "Studio",
+      "opens": 980,
+      "closes": 990,
+      "service": 5
+    }
+  ],
+  "adults": [
+    {
+      "adult": "Mina",
+      "place": "Home",
+      "ready": 930,
+      "until": 1010
+    }
+  ],
+  "journeys": [
+    {
+      "from": "Home",
+      "to": "Hall",
+      "minutes": 15
+    },
+    {
+      "from": "Home",
+      "to": "Studio",
+      "minutes": 10
+    },
+    {
+      "from": "Hall",
+      "to": "Studio",
+      "minutes": 20
+    },
+    {
+      "from": "Studio",
+      "to": "Hall",
+      "minutes": 15
+    }
+  ]
+}
